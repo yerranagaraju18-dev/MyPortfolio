@@ -6,10 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Yerra Nagaraju | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+
+<button id="backToTop" style="display: none;">
+    Back to Top
+</button>
+
+<!-- Your portfolio content goes here -->
+</body>
+</html>
 
     <!-- HEADER -->
     <header>
@@ -17,6 +27,7 @@
         <p>Aspiring Web Developer</p>
 
         <!-- NAVIGATION -->
+        <button id="themeBtn">Dark Mode</button>
         <nav>
             <ul>
                 <li><a href="#home">Home</a></li>
@@ -83,10 +94,14 @@
         </section>
 
         <!-- PROJECTS SECTION -->
-        <section id="projects">
-            <h2>My Projects</h2>
+     <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <article class="project-card">
+                <img src="Portfolio_Projects.png"
+                alt="Personal Portfolio Project"
+                class="project-image">
 
-            <article>
                 <h3>Project 1: Personal Portfolio</h3>
                 <p>
                     A personal portfolio website created
@@ -96,7 +111,10 @@
                 <p>Status: Currently Building</p>
             </article>
 
-            <article>
+            <article class="project-card">
+                <img src="Portfolio_Desktop.png"
+                alt="E-commerce Application"
+                class="project-image">
                 <h3>Project 2: E-Commerce Application</h3>
                 <p>
                     A learning project focused on understanding
@@ -106,7 +124,10 @@
                 <p>Status: Learning Project</p>
             </article>
 
-            <article>
+            <article class="project-card">
+                <img src="Portfolio_Mobile.png.jpeg"
+                alt="Web Development Practice"
+                class="project-image">
                 <h3>Project 3: Web Development Practice</h3>
                 <p>
                     Practicing HTML page structures, forms,
@@ -114,10 +135,9 @@
                 </p>
                 <p>Status: In Progress</p>
             </article>
-
-        </section>
-
-        <!-- CONTACT SECTION -->
+                </div>
+            </section>
+             <!-- CONTACT SECTION -->
         <section id="contact">
             <h2>Contact Me</h2>
 
@@ -125,48 +145,28 @@
                 Have an opportunity or want to connect?
                 Send me a message.
             </p>
+            <form action="https://formsubmit.co/yerranagaraju18@gmail.com"
+      method="POST">
 
-            <form action="#" method="post">
+    <input type="hidden" name="_subject"
+           value="New Portfolio Contact Message">
 
-                <label for="name">Your Name:</label>
-                <br>
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Enter your name"
-                    required
-                >
+    <label>Your Name:</label>
+    <input type="text" name="name"
+           placeholder="Enter your name" required>
 
-                <br><br>
+    <label>Your Email:</label>
+    <input type="email" name="email"
+           placeholder="Enter your email" required>
 
-                <label for="email">Your Email:</label>
-                <br>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    required
-                >
+    <label>Your Message:</label>
+    <textarea name="message"
+              placeholder="Write your message"
+              required></textarea>
 
-                <br><br>
+    <button type="submit">Send Message</button>
 
-                <label for="message">Your Message:</label>
-                <br>
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="5"
-                    placeholder="Write your message"
-                    required
-                ></textarea>
-
-                <br><br>
-
-                <button type="submit">Send Message</button>
-
-            </form>
+</form>
         </section>
 
     </main>
@@ -176,6 +176,10 @@
         <p>© 2026 Yerra Nagaraju. All Rights Reserved.</p>
         <p>Created with HTML5.</p>
     </footer>
+<button id="backToTop" style="display: none;">
+    Back to Top
+</button>
 
+<script src="script.js"></script>
 </body>
 </html>
